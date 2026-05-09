@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fcfcfc; /* Oqish-kulrang fon */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Arial', sans-serif;
+}
+
+.container {
+    text-align: center;
+}
+
+.title {
+    font-family: 'Lobster', cursive; /* Kursiv shrift */
+    color: #ff5e00; /* To'q sariq rang */
+    font-size: 80px;
+    margin-bottom: 50px;
+}
+
+.countdown-wrapper {
+    display: flex;
+    gap: 20px;
+}
+
+.time-box {
+    background: #fff;
+    width: 160px;
+    height: 180px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); /* Yumshoq soya */
+}
+
+.label {
+    font-family: 'Lobster', cursive;
+    color: #ff5e00;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.number {
+    font-family: 'Abril Fatface', serif; /* Qalin va chiroyli raqamlar */
+    color: #1a2a44; /* To'q ko'k rang */
+    font-size: 70px;
+    line-height: 1;
+}
